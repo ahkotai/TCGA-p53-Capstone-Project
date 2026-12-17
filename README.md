@@ -33,6 +33,19 @@ invasive carcinoma, and if so, in which direction?
   individual observations.
 - Integrates the statistical results into an automated verdict.
 
+### 03_extension.ipynb – Option A: TP53 deletion
+
+- Investigates whether TP53 copy number loss is associated with
+  altered MDM2 expression in TP53 wild-type breast tumours.
+- Explores the copy number distribution and justifies the
+  selection of a deletion threshold.
+- Evaluates the robustness of findings using threshold
+  sensitivity analysis.
+- Examines how wild-type group composition influences the
+  original mutation-associated effect size.
+- Includes independent validation tests for classification,
+  sample eligibility and threshold handling.
+
 ## How to run
 
 1. Open the notebooks in Google Colab.
@@ -44,6 +57,11 @@ invasive carcinoma, and if so, in which direction?
 Notebook 01 and Notebook 02 can be run independently.
 The required datasets are downloaded automatically by the
 supplied setup cells.
+
+For Notebook 03, run the setup cells followed by Option A only.
+Options B and C are intentionally left incomplete in accordance
+with the assignment instructions. Avoid using "Run all" for
+this notebook.
 
 ## Software and dependencies
 
@@ -78,6 +96,22 @@ tumours than in wild-type tumours (median difference = −0.53
 log2 units, p = 1.18 × 10⁻³³), consistent with MDM2 being a
 direct transcriptional target of p53 whose expression decreases
 following loss of p53 function.
+
+## Extension findings
+
+Among TP53 wild-type breast tumours, those classified as having
+TP53 copy number loss exhibited significantly higher MDM2
+expression than retained tumours (median difference = +0.158
+log2 units, p = 0.0105).
+
+This association was smaller and opposite in direction to the
+original mutation-associated difference. Excluding deletion-classified
+tumours and those with missing copy number measurements reduced
+the original median difference from −0.533 to −0.489 log2 units.
+
+The original conclusion remained supported, although the findings
+suggest that TP53 mutation and copy number loss may have different
+associations with MDM2 expression.
 
 ## Data sources and acknowledgements
 
